@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martina Moscato | Web Developer</title>
+<meta name="description" content="Creo siti belli e funzionali in giorni, non in mesi. Portfolio, web app interattive, negozi online e app con l’AI. Provincia di Bologna e tutta Italia.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Martina Moscato | Web Developer">
+<meta property="og:description" content="Creo siti belli e funzionali in giorni, non in mesi.">
+<!-- Dopo la pubblicazione: scrivere qui l'indirizzo completo, es. https://il-tuo-sito.vercel.app/images/anteprima.jpg -->
+<meta property="og:image" content="images/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Martina Moscato, web developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23445a48'/%3E%3Cpath d='m9 17 5 5 9-12' fill='none' stroke='white' stroke-width='3.500'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root {
+    --accent: #445a48; --accent-deep: #324436; --tint: #eff1ea;
+    --ink: #171b17; --muted: #586058; --line: #dcdfd6; --white: #fff;
+    --gutter: clamp(20px, 5vw, 64px); --section: clamp(80px, 11vw, 152px);
+    --radius: 14px; --ease: cubic-bezier(.2,.7,.2,1);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--white); color: var(--ink); font: 400 1.0625rem/1.6 Figtree, system-ui, sans-serif; }
+  h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
+  ul, ol { list-style: none; }
+  a { color: inherit; }
+  img { display: block; width: 100%; height: auto; }
+  h1, h2, h3, .brand { font-family: Syne, system-ui, sans-serif; font-weight: 700; text-wrap: balance; }
+  h2 { font-size: clamp(2.1rem, 4.6vw, 3.5rem); line-height: 1.08; letter-spacing: -.03em; }
+  h3 { font-size: 1.3rem; line-height: 1.25; letter-spacing: -.01em; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+  .i { width: 1.2em; height: 1.2em; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .wrap { max-width: 1240px; margin-inline: auto; padding-inline: var(--gutter); }
+  section.wrap { padding-block: var(--section); }
+  .head { max-width: 40rem; margin-bottom: clamp(40px, 5vw, 64px); }
+  .head p { margin-top: 16px; color: var(--muted); font-size: 1.15rem; }
+  .skip { position: absolute; left: 16px; top: -80px; z-index: 20; padding: 10px 16px; background: var(--ink); color: var(--white); }
+  .skip:focus { top: 12px; }
+
+  header { position: sticky; top: 0; z-index: 10; background: rgb(255 255 255 / .94); backdrop-filter: blur(10px); border-bottom: 1px solid transparent; transition: border-color .2s; }
+  header.stuck { border-color: var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
+  .brand { text-decoration: none; font-size: 1.1rem; white-space: nowrap; }
+  nav ul { display: flex; gap: clamp(16px, 3vw, 36px); }
+  nav a { display: block; padding: 12px 0; font-weight: 500; font-size: 1rem; text-decoration: none; }
+  nav a:hover { color: var(--accent); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 14px 28px; border: 0; border-radius: 10px; background: var(--accent); color: var(--white); font: 600 1.0625rem/1.2 Figtree, system-ui, sans-serif; text-decoration: none; cursor: pointer; transition: background .2s, transform .2s var(--ease); }
+  .btn:hover { background: var(--accent-deep); }
+  .btn:active { transform: translateY(1px); }
+  .btn .i { transition: transform .25s var(--ease); }
+  .btn:hover .i { transform: translateY(3px); }
+
+  .hero { display: grid; grid-template-columns: 54fr 46fr; --tall: clamp(520px, calc(100svh - 73px), 900px); height: var(--tall); }
+  .hero > div { align-self: center; padding: 40px clamp(24px, 3vw, 48px) 40px max(var(--gutter), calc((100vw - 1240px) / 2 + var(--gutter))); }
+  .portrait { height: var(--tall); object-fit: cover; object-position: 50% 78%; }
+  h1 { font-size: clamp(3rem, 6.4vw, 6.2rem); line-height: .96; letter-spacing: -.045em; }
+  .hero p { max-width: 25em; margin: 28px 0 40px; font-size: clamp(1.2rem, 1.9vw, 1.5rem); line-height: 1.45; color: var(--muted); text-wrap: pretty; }
+
+  .statement { max-width: 27em; padding-block: var(--section) clamp(32px, 4vw, 64px); font: 600 clamp(1.5rem, 3.1vw, 2.5rem)/1.3 Syne, system-ui, sans-serif; letter-spacing: -.02em; text-wrap: pretty; }
+  .statement strong { color: var(--accent); font-weight: inherit; }
+
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(48px, 6vw, 80px) clamp(24px, 3.5vw, 48px); }
+  .card { position: relative; }
+  .shot { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--tint); }
+  .shot img { aspect-ratio: 16 / 10; object-fit: cover; transition: transform .6s var(--ease); }
+  .card:has(.live):hover .shot img { transform: scale(1.025); }
+  .meta { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 22px 0 8px; }
+  .meta h3 { font-size: 1.5rem; }
+  .tag { padding: 5px 12px; border-radius: 6px; background: var(--tint); color: var(--accent-deep); font-weight: 600; font-size: .9rem; white-space: nowrap; }
+  .card p { color: var(--muted); }
+  .live, .soon { display: inline-flex; align-items: center; gap: 6px; padding: 10px 0; font-weight: 600; }
+  .live { color: var(--accent); text-decoration: none; }
+  .live::after { content: ""; position: absolute; inset: 0; }
+  .card:hover .live { text-decoration: underline; text-underline-offset: 5px; }
+  .live .i { transition: transform .25s var(--ease); }
+  .card:hover .live .i { transform: translate(2px, -2px); }
+  .soon { color: var(--muted); font-weight: 500; }
+
+  .case { display: grid; grid-template-columns: .9fr 1fr 1.15fr 1fr; gap: clamp(24px, 3vw, 44px); padding-block: 36px; border-top: 1px solid var(--line); }
+  .case:last-child { border-bottom: 1px solid var(--line); }
+  .case h3 { font-size: 1.5rem; }
+  .case span { display: block; margin-top: 6px; color: var(--muted); }
+  .case h4 { margin: 4px 0 8px; font-size: 1rem; font-weight: 600; color: var(--accent); }
+
+  .band { background: var(--tint); }
+  .offer { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1fr); gap: 20px; }
+  .offer > img { height: 100%; object-fit: cover; object-position: 45% 30%; border-radius: var(--radius); }
+  .services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .services li { padding: 28px 26px 32px; border-radius: var(--radius); background: var(--white); }
+  .services .i { width: 38px; height: 38px; margin-bottom: 44px; color: var(--accent); stroke-width: 1.400; }
+  .services p, .steps p { margin-top: 10px; color: var(--muted); }
+
+  .certs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
+  .cert { margin: 0; padding: clamp(16px, 2vw, 28px); border-radius: var(--radius); background: var(--white); }
+  .cert button { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 10px; overflow: hidden; background: none; cursor: zoom-in; transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .35s var(--ease); }
+  .cert button::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgb(255 255 255 / .75), transparent 45%); mix-blend-mode: soft-light; opacity: 0; transition: opacity .3s; }
+  .cert button:hover::after { opacity: 1; }
+  .cert figcaption { padding: 22px 4px 4px; }
+  .cert p { margin-top: 6px; color: var(--muted); }
+  .zoom { width: min(94vw, calc((94vh - 72px) * 1584 / 1232)); max-width: none; max-height: none; padding: 0; border: 0; border-radius: var(--radius); overflow: hidden; background: var(--white); }
+  .zoom::backdrop { background: rgb(23 27 23 / .82); }
+  .zoom[open] { animation: zoom .3s var(--ease); }
+  .zoom img { cursor: zoom-out; }
+  .zoom button { display: block; min-height: 48px; margin: 12px auto; padding: 10px 28px; border: 0; border-radius: 10px; background: var(--accent); color: var(--white); font: 600 1rem/1.2 Figtree, system-ui, sans-serif; cursor: pointer; }
+  .zoom button:hover { background: var(--accent-deep); }
+  @keyframes zoom { from { opacity: 0; transform: scale(.94); } }
+
+  .cta { min-height: 44px; padding: 10px 20px; font-size: 1rem; }
+  nav { margin-left: auto; }
+
+  .problems { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 4vw, 56px) clamp(32px, 6vw, 96px); margin: 0; }
+  .problems dt { font: 700 clamp(1.3rem, 2vw, 1.6rem)/1.25 Syne, system-ui, sans-serif; letter-spacing: -.015em; color: var(--accent); text-wrap: balance; }
+  .problems dd { max-width: 32em; margin: 10px 0 0; }
+
+  .services li { display: flex; flex-direction: column; align-items: flex-start; }
+  .example { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; padding: 18px 0 4px; color: var(--accent); font-weight: 600; text-underline-offset: 5px; }
+  .services .example .i { width: 1.1em; height: 1.1em; margin: 0; stroke-width: 1.8; }
+
+  .faq { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 40px clamp(40px, 7vw, 104px); align-items: start; }
+  .faq > div > p { margin-top: 16px; color: var(--muted); font-size: 1.15rem; }
+  .faq a { color: var(--accent); font-weight: 600; text-underline-offset: 4px; }
+  details { border-top: 1px solid #cdd3c7; }
+  details:last-child { border-bottom: 1px solid #cdd3c7; }
+  summary { position: relative; padding: 22px 48px 22px 0; font-weight: 600; font-size: 1.15rem; line-height: 1.4; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover { color: var(--accent); }
+  summary::before, summary::after { content: ""; position: absolute; top: 50%; right: 6px; width: 16px; height: 2px; background: var(--accent); transition: transform .25s var(--ease); }
+  summary::after { transform: rotate(90deg); }
+  details[open] summary::after { transform: none; }
+  details p { max-width: 36em; padding: 0 48px 26px 0; color: var(--muted); }
+
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .steps li { position: relative; padding-right: clamp(24px, 4vw, 56px); }
+  .steps li:not(:last-child)::before { content: ""; position: absolute; top: 32px; left: 80px; right: 16px; height: 2px; background: var(--line); }
+  .steps li:not(:last-child)::after { content: ""; position: absolute; top: 28px; right: 17px; width: 9px; height: 9px; border: solid var(--accent); border-width: 2px 2px 0 0; transform: rotate(45deg); }
+  .dot { display: grid; place-items: center; width: 64px; height: 64px; margin-bottom: 28px; border-radius: 50%; background: var(--accent); color: var(--white); }
+  .dot .i { width: 28px; height: 28px; }
+
+  .contact { background: var(--accent); color: var(--white); }
+  .contact .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 7vw, 104px); }
+  .contact .intro p { max-width: 26em; margin: 20px 0 32px; font-size: 1.15rem; color: #e8ede4; }
+  .wa { background: var(--white); color: var(--accent-deep); }
+  .wa:hover { background: #e8ede4; }
+  .btn.wa:hover .i { transform: none; }
+  .contact .wa:focus-visible { outline-color: var(--white); }
+  .wa .i { width: 1.5em; height: 1.5em; }
+  .contact .intro .call { margin: 16px 0 0; font-size: 1.0625rem; }
+  .contact .intro .area { margin: 32px 0 0; font-size: 1.0625rem; }
+  .consent { color: var(--muted); font-size: 1rem; }
+  .consent a { color: var(--accent); }
+  .cookie { position: fixed; left: 20px; bottom: 20px; z-index: 15; width: min(440px, calc(100% - 40px)); padding: 20px 22px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 12px 36px rgb(23 27 23 / .16); }
+  .cookie[hidden] { display: none; }
+  .cookie p { margin: 0 0 16px; font-size: 1rem; line-height: 1.5; color: var(--ink); }
+  .cookie .btn { min-height: 46px; padding: 10px 24px; }
+  form { display: grid; gap: 20px; padding: clamp(24px, 3.5vw, 40px); border-radius: var(--radius); background: var(--white); color: var(--ink); }
+  label { display: block; margin-bottom: 7px; font-weight: 600; font-size: 1rem; }
+  input, textarea { display: block; width: 100%; padding: 13px 14px; border: 1px solid #858c82; border-radius: 8px; background: var(--white); color: var(--ink); font: inherit; }
+  textarea { min-height: 132px; resize: vertical; }
+  input:focus, textarea:focus { outline: 3px solid #c5d1c5; outline-offset: 0; border-color: var(--accent); }
+  .trap { position: absolute; left: -9999px; }
+  .btn:disabled { opacity: .65; cursor: progress; }
+  .status { font-weight: 500; }
+  .status:empty { display: none; }
+  .status.bad { color: #b42318; }
+  .status.ok { color: #116b3c; }
+
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-block: 32px; color: var(--muted); }
+
+  .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s var(--ease), transform .6s var(--ease); }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 800px) { .certs { grid-template-columns: 1fr; } }
+  @media (max-width: 900px) { .offer { grid-template-columns: 1fr; } .offer > img { height: auto; aspect-ratio: 1; } }
+  @media (max-width: 1000px) { .case { grid-template-columns: repeat(3, minmax(0, 1fr)); } .case > :first-child { grid-column: 1 / -1; } }
+  @media (max-width: 800px) {
+    .problems, .faq { grid-template-columns: 1fr; }
+    .case { grid-template-columns: 1fr; gap: 20px; }
+    .hero { grid-template-columns: 1fr; height: auto; }
+    .hero > div { padding: 48px var(--gutter); }
+    .portrait { height: auto; aspect-ratio: 4 / 4.6; object-position: 50% 85%; }
+    .contact .wrap { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr; gap: 40px; }
+    .steps li { padding: 0 0 0 88px; min-height: 64px; }
+    .dot { position: absolute; left: 0; top: 0; }
+    .steps li:not(:last-child)::before { top: 76px; bottom: -28px; left: 31px; right: auto; width: 2px; height: auto; }
+    .steps li:not(:last-child)::after { top: auto; bottom: -28px; left: 27.5px; right: auto; transform: rotate(135deg); }
+  }
+  @media (max-width: 620px) {
+    .grid { grid-template-columns: 1fr; }
+    header .wrap { flex-wrap: wrap; gap: 0 20px; padding-block: 8px 2px; }
+    nav { order: 3; width: 100%; } header .cta { width: auto; min-height: 40px; padding: 8px 16px; } nav ul { justify-content: space-between; gap: 8px; }
+    html { scroll-padding-top: 101px; }
+  }
+  @media (max-width: 480px) {
+    .services { grid-template-columns: 1fr; }
+    .services .i { margin-bottom: 24px; }
+    .btn { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .js .reveal { opacity: 1; transform: none; }
+  }
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#work">Vai ai progetti</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Martina Moscato</a>
+    <nav aria-label="Principale"><ul>
+      <li><a href="#work">Progetti</a></li><li><a href="#services">Servizi</a></li><li><a href="#process">Metodo</a></li><li><a href="#faq">Domande</a></li>
+    </ul></nav>
+    <a class="btn cta" href="#contact">Contattami</a>
+  </div>
+</header>
+<main id="top">
+  <div class="hero">
+    <div>
+      <h1>Martina Moscato</h1>
+      <p>Creo siti belli e funzionali in giorni, non in mesi</p>
+      <a class="btn" href="#work">Guarda i miei lavori <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+    </div>
+    <img class="portrait" src="images/ritratto.jpg" srcset="images/ritratto-800.jpg 800w, images/ritratto.jpg 1600w" sizes="(max-width: 800px) 100vw, 46vw" width="1600" height="2000" fetchpriority="high" alt="Martina Moscato sorride accanto a una finestra, in camicia bianca">
+  </div>
+
+  <div class="wrap">
+    <p class="statement reveal">Utilizzo strumenti di intelligenza artificiale all’avanguardia per realizzare siti web professionali e personalizzati <strong>in modo più rapido e a costi inferiori</strong> rispetto allo sviluppo tradizionale.</p>
+  </div>
+
+  <section class="wrap" id="work" style="padding-top:clamp(48px,6vw,88px)">
+    <div class="head"><h2>Progetti</h2><p>Sei lavori, sei obiettivi diversi. Aprili e provali.</p></div>
+    <div class="grid">
+      <article class="card reveal" id="progetto-karina">
+        <div class="shot"><img src="images/karina.jpg" width="1200" height="750" loading="lazy" alt="Pagina iniziale di Karina"></div>
+        <div class="meta"><h3>Karina</h3><span class="tag">Portfolio</span></div>
+        <p>Un portfolio in bianco e nero per una fotografa di matrimoni.</p>
+        <a class="live" href="https://karina-portfolio-tau.vercel.app" target="_blank" rel="noopener" aria-label="Vedi online: Karina">Vedi online <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
+      <article class="card reveal" id="progetto-suzy">
+        <div class="shot"><img src="images/suzy.jpg" width="1200" height="750" loading="lazy" alt="Pagina iniziale di Wander With Suzy"></div>
+        <div class="meta"><h3>Wander With Suzy</h3><span class="tag">Interattivo</span></div>
+        <p>Un blog di viaggi da esplorare su una mappa del mondo interattiva.</p>
+        <a class="live" href="https://suzy-travel-blog-three.vercel.app" target="_blank" rel="noopener" aria-label="Vedi online: Wander With Suzy">Vedi online <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
+      <article class="card reveal" id="progetto-carlos">
+        <div class="shot"><img src="images/carlos.jpg" width="1200" height="750" loading="lazy" alt="Pagina iniziale di DJ Carlos"></div>
+        <div class="meta"><h3>DJ Carlos</h3><span class="tag">Web App</span></div>
+        <p>Prossime date, mix da ascoltare e richieste di prenotazione online.</p>
+        <a class="live" href="https://carlos-dj-site-ochre.vercel.app" target="_blank" rel="noopener" aria-label="Vedi online: DJ Carlos">Vedi online <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
+      <article class="card reveal" id="progetto-diana">
+        <div class="shot"><img src="images/diana.jpg" width="1200" height="750" loading="lazy" alt="Pagina iniziale di Diana"></div>
+        <div class="meta"><h3>Diana</h3><span class="tag">E-Commerce</span></div>
+        <p>La casa di un’artista R&amp;B: nuova musica, merchandising e carrello.</p>
+        <a class="live" href="https://diana-rnb-site.vercel.app" target="_blank" rel="noopener" aria-label="Vedi online: Diana">Vedi online <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
+      <article class="card reveal" id="progetto-drake">
+        <div class="shot"><img src="images/drake.jpg" width="1200" height="750" loading="lazy" alt="Pagina iniziale di Drake Lingue"></div>
+        <div class="meta"><h3>Drake Lingue</h3><span class="tag">App AI</span></div>
+        <p>Brevi lezioni di lingua con un tutor AI che corregge con gentilezza.</p>
+        <a class="live" href="https://sensei-english-drab.vercel.app" target="_blank" rel="noopener" aria-label="Vedi online: Drake Lingue">Vedi online <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
+      <article class="card reveal" id="progetto-olivia">
+        <div class="shot"><img src="images/olivia.jpg" width="1200" height="750" loading="lazy" alt="Pagina iniziale di Neon Runner"></div>
+        <div class="meta"><h3>Neon Runner</h3><span class="tag">Gioco</span></div>
+        <p>Un gioco di corsa arcade, da tastiera o da telefono, nel browser.</p>
+        <a class="live" href="https://olivia-neon-runner-seven.vercel.app" target="_blank" rel="noopener" aria-label="Vedi online: Neon Runner">Vedi online <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="cases" style="padding-top:0">
+    <div class="head"><h2>Casi di studio</h2></div>
+    <div>
+      <article class="case reveal">
+        <div><h3>Karina</h3><span>Fotografa di matrimoni</span></div>
+        <div><h4>La sfida</h4><p>Karina, fotografa di matrimoni, aveva bisogno di un portfolio che lasciasse parlare le sue immagini.</p></div>
+        <div><h4>Cosa ho realizzato</h4><p>Ho realizzato un sito responsive di quattro pagine con galleria in stile masonry, lightbox e modulo di contatto.</p></div>
+        <div><h4>Il risultato</h4><p>Il bianco e nero, i caratteri grandi e le dissolvenze lente rispecchiano il suo stile discreto e senza tempo.</p></div>
+      </article>
+      <article class="case reveal">
+        <div><h3>Wander With Suzy</h3><span>Blog di viaggi</span></div>
+        <div><h4>La sfida</h4><p>Suzy, blogger di viaggi, voleva che i lettori trovassero i suoi racconti esplorando, non scorrendo un elenco.</p></div>
+        <div><h4>Cosa ho realizzato</h4><p>Ho realizzato un blog con mappa del mondo interattiva, filtri per cultura, cibo e avventura e iscrizione alla newsletter.</p></div>
+        <div><h4>Il risultato</h4><p>Il crema, il verde e il corallo, con caratteri morbidi, danno al sito l’aria di un diario di viaggio.</p></div>
+      </article>
+      <article class="case reveal">
+        <div><h3>DJ Carlos</h3><span>DJ e producer</span></div>
+        <div><h4>La sfida</h4><p>Carlos, DJ di Città del Messico, aveva bisogno di far ascoltare i suoi mix e ricevere richieste di prenotazione dallo stesso sito.</p></div>
+        <div><h4>Cosa ho realizzato</h4><p>Ho realizzato un sito con le prossime date, un lettore audio che continua da una pagina all’altra e un modulo di prenotazione con data, tipo di evento e budget.</p></div>
+        <div><h4>Il risultato</h4><p>Il fondo scuro e le luci al neon viola e rosa portano sullo schermo l’atmosfera di una serata in discoteca.</p></div>
+      </article>
+      <article class="case reveal">
+        <div><h3>Diana</h3><span>Artista R&amp;B</span></div>
+        <div><h4>La sfida</h4><p>Diana, artista R&amp;B, aveva bisogno di un unico posto per il nuovo singolo, le date del tour e il merchandising.</p></div>
+        <div><h4>Cosa ho realizzato</h4><p>Ho realizzato un sito con lettore audio, pagina del tour e negozio, con un carrello che conserva gli articoli e link di pagamento Stripe.</p></div>
+        <div><h4>Il risultato</h4><p>Le lettere decise, lo spazio bianco e un solo accento blu tengono l’attenzione sulla sua musica.</p></div>
+      </article>
+      <article class="case reveal">
+        <div><h3>Drake Lingue</h3><span>App per imparare le lingue</span></div>
+        <div><h4>La sfida</h4><p>Drake cercava un modo per far esercitare gli adulti nelle lingue pochi minuti alla volta, senza sentirsi giudicati.</p></div>
+        <div><h4>Cosa ho realizzato</h4><p>Ho realizzato un’app installabile con lezioni di inglese, spagnolo e francese, audio della pronuncia, progressi salvati e un tutor AI per l’inglese.</p></div>
+        <div><h4>Il risultato</h4><p>I colori caldi, i piccoli obiettivi quotidiani e le correzioni gentili rendono l’esercizio incoraggiante.</p></div>
+      </article>
+      <article class="case reveal">
+        <div><h3>Neon Runner</h3><span>Gioco per browser</span></div>
+        <div><h4>La sfida</h4><p>Olivia voleva un gioco immediato, da aprire e giocare subito, sul computer e sul telefono.</p></div>
+        <div><h4>Cosa ho realizzato</h4><p>Ho realizzato un gioco di corsa a tre corsie con ostacoli, monete, potenziamenti, effetti sonori e punteggio record salvato.</p></div>
+        <div><h4>Il risultato</h4><p>La strada al neon e la velocità che cresce invogliano a fare subito un’altra partita.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="problems" style="padding-top:0">
+    <div class="head"><h2>Ti riconosci in una di queste situazioni?</h2></div>
+    <dl class="problems">
+      <div class="reveal"><dt>Non hai ancora un sito?</dt><dd>Partiamo da zero: definiamo insieme cosa serve, poi penso io a struttura, grafica e pubblicazione.</dd></div>
+      <div class="reveal"><dt>Il tuo sito sembra vecchio?</dt><dd>Lo riprogetto con un aspetto attuale, facile da leggere anche dal telefono.</dd></div>
+      <div class="reveal"><dt>Ti visitano, ma non ti contattano?</dt><dd>Rendo chiaro cosa offri e metto in evidenza il modo per scriverti, prenotare o acquistare.</dd></div>
+      <div class="reveal"><dt>Rispondi sempre alle stesse domande?</dt><dd>Le risposte trovano posto sul sito, anche con un assistente AI che le dà al posto tuo.</dd></div>
+    </dl>
+  </section>
+
+  <div class="band"><section class="wrap" id="services">
+    <div class="head"><h2>Cosa posso creare per te</h2></div>
+    <div class="offer"><img src="images/al-lavoro.jpg" srcset="images/al-lavoro-800.jpg 800w, images/al-lavoro.jpg 1121w" sizes="(max-width: 900px) 100vw, 500px" width="1121" height="1403" loading="lazy" alt="Martina al lavoro sul portatile, seduta su un divano chiaro">
+    <ul class="services">
+      <li class="reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h5v4H7zM16 13h1M16 17h1"/></svg><h3>Siti portfolio</h3><p>Il tuo lavoro, presentato in modo che resti impresso e che sia facile contattarti.</p><a class="example" href="#progetto-karina">Guarda il sito di Karina <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></li>
+      <li class="reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 10 4.5 10 1.7-4.3L20.500 14z"/><path d="M10 3v2.500M3 10h2.500M5 5l1.800 1.800M15 5l-1.800 1.800"/></svg><h3>Web app interattive</h3><p>Mappe, lettori audio, prenotazioni: pagine utili a chi ti visita.</p><a class="example" href="#progetto-suzy">Guarda la mappa di Suzy <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></li>
+      <li class="reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4zM9 11V7a3 3 0 0 1 6 0v4"/></svg><h3>Negozi e&#8209;commerce</h3><p>Un catalogo chiaro e un carrello facile da usare, anche dal telefono.</p><a class="example" href="#progetto-diana">Guarda il negozio di Diana <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></li>
+      <li class="reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-8l-4 4v-4H4z"/><path d="M12 7.500c.3 2 1 2.700 3 3-2 .3-2.700 1-3 3-.3-2-1-2.700-3-3 2-.3 2.700-1 3-3z"/></svg><h3>App con l’AI</h3><p>Tutor e assistenti integrati nel tuo prodotto, con un compito preciso.</p><a class="example" href="#progetto-drake">Guarda l’app di Drake <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></li>
+    </ul></div>
+    <div class="certs" id="certificazioni">
+      <figure class="cert reveal">
+        <button type="button" aria-label="Ingrandisci il certificato: Padronanza del Vibe Coding">
+          <img src="images/certificato-vibe-coding.jpg" width="1584" height="1232" loading="lazy" alt="Certificato di completamento, Padronanza del Vibe Coding, livello Platino, rilasciato a Martina Moscato il 20 dicembre 2026. ID credenziale 996855097741.">
+        </button>
+        <figcaption><h3>Padronanza del Vibe Coding</h3><p>Certificazione Platino, 20 dicembre 2026</p></figcaption>
+      </figure>
+      <figure class="cert reveal">
+        <button type="button" aria-label="Ingrandisci il certificato: Claude per il marketing">
+          <img src="images/certificato-claude-marketing.jpg" width="1584" height="1232" loading="lazy" alt="Certificato di completamento, Claude per il marketing, livello Platino, rilasciato a Martina Moscato il 12 dicembre 2026. ID credenziale 553861965351.">
+        </button>
+        <figcaption><h3>Claude per il marketing</h3><p>Certificazione Platino, 12 dicembre 2026</p></figcaption>
+      </figure>
+    </div>
+  </section></div>
+
+  <section class="wrap" id="process">
+    <div class="head"><h2>Come lavoreremo insieme</h2></div>
+    <ol class="steps">
+      <li class="reveal"><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h13v9H9l-3 3v-3H3zM19 9h2v8h-2v3l-3-3h-5"/></svg></span><h3>Parliamo delle tue esigenze</h3><p>Mi racconti, per messaggio o in videochiamata, cosa fai, a chi ti rivolgi e cosa deve ottenere il sito.</p></li>
+      <li class="reveal"><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.500 5l-3 14"/></svg></span><h3>Creo e perfeziono</h3><p>Vedi presto una versione funzionante e la sistemiamo insieme.</p></li>
+      <li class="reveal"><span class="dot"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21 9 9l6 6zM14 4v2M19 5l-2.500 2.500M20 10h-2M15 10l1-1"/></svg></span><h3>Andiamo online e festeggiamo</h3><p>Il sito è online, sul tuo dominio, pronto da condividere.</p></li>
+    </ol>
+  </section>
+
+  <div class="band"><section class="wrap faq" id="faq">
+    <div><h2>Domande frequenti</h2><p>Non trovi la tua? <a href="#contact">Scrivimi</a>.</p></div>
+    <div>
+      <details open><summary>Quanto costa un sito?</summary><p>Dipende da quante pagine ti servono e da cosa devono fare: un portfolio richiede meno lavoro di un negozio online. Raccontami il progetto e ti preparo un preventivo su misura.</p></details>
+      <details><summary>Quanto tempo serve?</summary><p>L’obiettivo è lavorare in giorni, non in mesi. I tempi precisi dipendono dalla complessità e da quando sono pronti testi e foto: li concordiamo prima di iniziare.</p></details>
+      <details><summary>Devo avere già testi e foto?</summary><p>No. Se li hai, partiamo da quelli. Altrimenti ti aiuto a capire quali servono e nel frattempo lavoro con contenuti provvisori.</p></details>
+      <details><summary>Posso chiedere modifiche mentre lavori?</summary><p>Sì. Vedi presto una versione funzionante, mi dici cosa cambieresti e la sistemiamo insieme.</p></details>
+      <details><summary>Il sito funzionerà bene sul telefono?</summary><p>Sì. Ogni sito si adatta a telefono, tablet e computer, e lo controllo su schermi diversi prima di pubblicarlo.</p></details>
+      <details><summary>Usare l’intelligenza artificiale significa avere un sito uguale agli altri?</summary><p>No. L’AI mi fa risparmiare tempo nella realizzazione, mentre stile, testi e funzioni nascono dal tuo progetto. I sei lavori in questa pagina sono tutti diversi tra loro.</p></details>
+    </div>
+  </section></div>
+
+  <div class="contact"><section class="wrap" id="contact">
+    <div class="intro">
+      <h2>Raccontami cosa ti serve</h2>
+      <p>Bastano poche righe per iniziare: cosa fai e cosa vorresti dal tuo sito.</p>
+      <a class="btn wa" href="https://wa.me/393421060063?text=Ciao%20Martina%2C%20ho%20visto%20il%20tuo%20portfolio%20e%20vorrei%20parlarti%20di%20un%20progetto." target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500 5 16a8.500 8.500 0 1 1 3.200 3.100z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.800-2-1-1 .8a5 5 0 0 1-2.500-2.500l.8-1-1-2z"/></svg> Scrivimi su WhatsApp</a>
+      <p class="call">Preferisci parlarne a voce? Scrivimi lì e fissiamo una videochiamata su WhatsApp.</p>
+      <p class="area">Lavoro con clienti in tutta Italia, dalla provincia di Bologna. Ogni preventivo è personalizzato.</p>
+    </div>
+    <form action="https://formspree.io/f/xaejpnrq" method="POST">
+      <div><label for="name">Nome</label><input id="name" name="name" autocomplete="name" required></div>
+      <div><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="message">Messaggio</label><textarea id="message" name="message" required></textarea></div>
+      <div class="trap" aria-hidden="true"><label for="gotcha">Lascia vuoto</label><input id="gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+      <button class="btn" type="submit">Invia messaggio</button>
+      <p class="consent">Uso questi dati solo per risponderti. Leggi l’<a href="privacy.html">informativa sulla privacy</a>.</p>
+      <p class="status" role="status"></p>
+    </form>
+  </section></div>
+</main>
+<dialog class="zoom" aria-label="Certificato ingrandito">
+  <img src="images/certificato-vibe-coding.jpg" width="1584" height="1232" loading="lazy" alt="">
+  <button type="button">Chiudi</button>
+</dialog>
+<section class="cookie" id="cookie" aria-label="Avviso sui cookie" hidden>
+  <p>Questo sito non usa cookie di profilazione né di statistica. Nel tuo browser salvo solo la chiusura di questo avviso. <a href="privacy.html#cookie">Scopri di più</a></p>
+  <button class="btn" type="button">Ho capito</button>
+</section>
+<footer><div class="wrap"><span>© 2026 Martina Moscato</span><a href="privacy.html">Privacy</a><a href="#top">Torna all’inizio</a></div></footer>
+<script>
+  const header = document.querySelector('header');
+  const onScroll = () => header.classList.toggle('stuck', scrollY > 8);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  const seen = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -6% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => seen.observe(el));
+
+  // Certificati: si inclinano seguendo il mouse e si aprono ingranditi nella pagina
+  const zoom = document.querySelector('.zoom');
+  const tilt = matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)');
+  document.querySelectorAll('.cert button').forEach((card) => {
+    card.addEventListener('pointermove', (e) => {
+      if (!tilt.matches) return;
+      const x = e.offsetX / card.offsetWidth, y = e.offsetY / card.offsetHeight;
+      card.style.setProperty('--ry', `${(x - .5) * 9}deg`);
+      card.style.setProperty('--rx', `${(.5 - y) * 9}deg`);
+      card.style.setProperty('--mx', `${x * 100}%`);
+      card.style.setProperty('--my', `${y * 100}%`);
+    });
+    card.addEventListener('pointerleave', () => card.removeAttribute('style'));
+    card.addEventListener('click', () => {
+      const from = card.querySelector('img'), to = zoom.querySelector('img');
+      to.src = from.src; to.alt = from.alt;
+      zoom.showModal();
+    });
+  });
+  zoom.addEventListener('click', () => zoom.close());   // immagine, sfondo o pulsante
+
+  const cookie = document.getElementById('cookie');
+  try { cookie.hidden = localStorage.getItem('avviso-cookie') === 'chiuso'; } catch { cookie.hidden = false; }
+  cookie.querySelector('button').addEventListener('click', () => {
+    cookie.hidden = true;
+    try { localStorage.setItem('avviso-cookie', 'chiuso'); } catch {}
+  });
+
+  const form = document.querySelector('form');
+  const button = form.querySelector('button');
+  const status = form.querySelector('.status');
+  const say = (text, kind) => { status.textContent = text; status.className = 'status ' + kind; };
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (button.disabled) return;
+    button.disabled = true; button.textContent = 'Invio in corso…'; say('', '');
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      say('Messaggio inviato. Ti risponderò via e-mail.', 'ok');
+    } catch {
+      say('Il messaggio non è stato inviato. Riprova, oppure scrivimi su WhatsApp.', 'bad');
+    } finally { button.disabled = false; button.textContent = 'Invia messaggio'; }
+  });
+</script>
+</body>
+</html>
